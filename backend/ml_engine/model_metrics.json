@@ -1,0 +1,45 @@
+{
+  "validation_strategy": "chronological_date_split",
+  "date_range": {
+    "start": "2026-10-07",
+    "end": "2026-10-25",
+    "cutoff": "2026-10-22"
+  },
+  "dataset": {
+    "total_records": 19794,
+    "trains": 50,
+    "stations": 408
+  },
+  "context_models": {
+    "arrival": {
+      "r2": 0.6087,
+      "mae_mins": 36.62,
+      "train_rows": 15172,
+      "test_rows": 3597,
+      "total_rows": 18769
+    },
+    "departure": {
+      "r2": 0.5875,
+      "mae_mins": 34.83,
+      "train_rows": 15056,
+      "test_rows": 3574,
+      "total_rows": 18630
+    }
+  },
+  "live_propagation_models": {
+    "arrival": {
+      "r2": 0.9912,
+      "mae_mins": 6.76,
+      "train_rows": 15172,
+      "test_rows": 3597,
+      "total_rows": 18769
+    },
+    "departure": {
+      "r2": 0.9835,
+      "mae_mins": 7.91,
+      "train_rows": 15056,
+      "test_rows": 3574,
+      "total_rows": 18630
+    }
+  }
+}

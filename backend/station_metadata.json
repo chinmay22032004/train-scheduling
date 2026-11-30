@@ -1,0 +1,2858 @@
+{
+  "ABKA": {
+    "name": "AMBIKA KALNA",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 88.353984,
+    "lat": 23.211377
+  },
+  "ACRN": {
+    "name": "ACRN",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "ADRA": {
+    "name": "ADRA JN",
+    "zone": "SER",
+    "state": "West Bengal",
+    "lon": 86.67466499999999,
+    "lat": 23.495992
+  },
+  "ADTP": {
+    "name": "ADITYAPUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.158954,
+    "lat": 22.782212
+  },
+  "ADVI": {
+    "name": "ADAVALI",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.592514,
+    "lat": 16.921753
+  },
+  "AGY": {
+    "name": "AGORI KHAS",
+    "zone": "NCR",
+    "state": "Uttar Pradesh",
+    "lon": 83.056105,
+    "lat": 24.59896
+  },
+  "AHA": {
+    "name": "ABHAIPUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.32307245909999,
+    "lat": 25.2159864584
+  },
+  "AK": {
+    "name": "AKOLA JN",
+    "zone": "",
+    "state": "",
+    "lon": 77.005497,
+    "lat": 20.723084
+  },
+  "AKN": {
+    "name": "AKBARNAGAR",
+    "zone": "",
+    "state": "",
+    "lon": 86.8345333624,
+    "lat": 25.234880766899998
+  },
+  "ANG": {
+    "name": "AHMADNAGAR",
+    "zone": "",
+    "state": "",
+    "lon": 74.721882467,
+    "lat": 19.075519477700002
+  },
+  "ANO": {
+    "name": "ANJANI",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.399308,
+    "lat": 17.620604999999998
+  },
+  "ANR": {
+    "name": "ANARA",
+    "zone": "SER",
+    "state": "West Bengal",
+    "lon": 86.559763,
+    "lat": 23.481082
+  },
+  "APTA": {
+    "name": "APTA",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 73.152629,
+    "lat": 18.863471
+  },
+  "ARA": {
+    "name": "ARA",
+    "zone": "",
+    "state": "",
+    "lon": 84.66259600000001,
+    "lat": 25.548889
+  },
+  "ASN": {
+    "name": "ASANSOL JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.975152,
+    "lat": 23.691441
+  },
+  "AUBR": {
+    "name": "ANUGRAHA NARAYAN ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 84.3298444,
+    "lat": 24.855955599999998
+  },
+  "AVRD": {
+    "name": "ARAVALI ROAD",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.53816,
+    "lat": 17.316531
+  },
+  "AZ": {
+    "name": "AZIMGANJ JN",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 88.256764,
+    "lat": 24.219053
+  },
+  "BAP": {
+    "name": "BELAPUR",
+    "zone": "",
+    "state": "",
+    "lon": 74.6617443079,
+    "lat": 19.619569311800003
+  },
+  "BARH": {
+    "name": "BARH",
+    "zone": "",
+    "state": "",
+    "lon": 85.70942600000001,
+    "lat": 25.46165
+  },
+  "BBM": {
+    "name": "BARABHUM",
+    "zone": "",
+    "state": "",
+    "lon": 86.2112372,
+    "lat": 23.0912864
+  },
+  "BBU": {
+    "name": "BHABUA ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 83.618913,
+    "lat": 25.173007
+  },
+  "BCA": {
+    "name": "BACHWARA JN",
+    "zone": "",
+    "state": "",
+    "lon": 85.90014240000001,
+    "lat": 25.5812576
+  },
+  "BCQ": {
+    "name": "BARACHAK",
+    "zone": "",
+    "state": "",
+    "lon": 86.92813299999999,
+    "lat": 23.706726
+  },
+  "BD": {
+    "name": "BADNERA JN",
+    "zone": "",
+    "state": "",
+    "lon": 77.73231969999999,
+    "lat": 20.8567925
+  },
+  "BDC": {
+    "name": "BANDEL JN",
+    "zone": "",
+    "state": "",
+    "lon": 88.3793623,
+    "lat": 22.9236565
+  },
+  "BDL": {
+    "name": "VINDHYACHAL",
+    "zone": "",
+    "state": "",
+    "lon": 82.5020212,
+    "lat": 25.160771699999998
+  },
+  "BEHS": {
+    "name": "Bihar Sharif",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 85.5390747,
+    "lat": 25.206116
+  },
+  "BEO": {
+    "name": "BIROHE",
+    "zone": "",
+    "state": "",
+    "lon": 82.449749,
+    "lat": 25.173789
+  },
+  "BEP": {
+    "name": "BHEERPUR",
+    "zone": "",
+    "state": "",
+    "lon": 81.98924,
+    "lat": 25.265024
+  },
+  "BGP": {
+    "name": "BHAGALPUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.9767918,
+    "lat": 25.241909300000003
+  },
+  "BGS": {
+    "name": "BEGU SARAI",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 86.134476,
+    "lat": 25.425296
+  },
+  "BHB": {
+    "name": "BADLA GHAT",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 86.5871439,
+    "lat": 25.553762900000002
+  },
+  "BHBV": {
+    "name": "BLOCK HUT B",
+    "zone": "",
+    "state": "",
+    "lon": 83.102203,
+    "lat": 25.274869
+  },
+  "BHKH": {
+    "name": "BAGHOI KUSA",
+    "zone": "",
+    "state": "",
+    "lon": 84.46243313289999,
+    "lat": 24.8399006513
+  },
+  "BHLE": {
+    "name": "Barahat",
+    "zone": "ER",
+    "state": "Bihar",
+    "lon": 87.0100837976,
+    "lat": 24.9206004744
+  },
+  "BHN": {
+    "name": "BHULI",
+    "zone": "",
+    "state": "",
+    "lon": 86.39469277709999,
+    "lat": 23.8022772592
+  },
+  "BHP": {
+    "name": "BOLPUR SHANTINIKETAN",
+    "zone": "",
+    "state": "",
+    "lon": 87.698136,
+    "lat": 23.657804000000002
+  },
+  "BHW": {
+    "name": "BARHARWA JN",
+    "zone": "",
+    "state": "",
+    "lon": 87.77449299999999,
+    "lat": 24.857748
+  },
+  "BJE": {
+    "name": "Bhojudih Junction",
+    "zone": "SER",
+    "state": "Jharkhand",
+    "lon": 86.4469993,
+    "lat": 23.642174999999998
+  },
+  "BJU": {
+    "name": "BARAUNI JN",
+    "zone": "",
+    "state": "",
+    "lon": 85.988748,
+    "lat": 25.461768000000003
+  },
+  "BKP": {
+    "name": "BAKHTIYARPUR JN",
+    "zone": "",
+    "state": "",
+    "lon": 85.52956400000001,
+    "lat": 25.456110000000002
+  },
+  "BKSC": {
+    "name": "BOKARO STEEL CITY",
+    "zone": "",
+    "state": "",
+    "lon": 86.08501600000001,
+    "lat": 23.656551
+  },
+  "BLME": {
+    "name": "BHOLLDIH",
+    "zone": "",
+    "state": "",
+    "lon": 86.116898,
+    "lat": 23.898444
+  },
+  "BLZ": {
+    "name": "BUDHLADA",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 75.5496866,
+    "lat": 29.9217422
+  },
+  "BNF": {
+    "name": "BANDHUA",
+    "zone": "",
+    "state": "",
+    "lon": 85.06620037,
+    "lat": 24.75197374
+  },
+  "BNSL": {
+    "name": "BANSINALA HALT",
+    "zone": "",
+    "state": "",
+    "lon": 85.16182409000001,
+    "lat": 24.66529241
+  },
+  "BPH": {
+    "name": "BELPAHAR",
+    "zone": "",
+    "state": "",
+    "lon": 83.84907630000001,
+    "lat": 21.827212300000003
+  },
+  "BQP": {
+    "name": "Bighapur",
+    "zone": "NR",
+    "state": "Uttar Pradesh",
+    "lon": 80.6934544,
+    "lat": 26.3551471
+  },
+  "BRD": {
+    "name": "BHANDARA ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 79.64752299999999,
+    "lat": 21.238512
+  },
+  "BRJN": {
+    "name": "BRAJRAJNAGAR",
+    "zone": "",
+    "state": "",
+    "lon": 83.923653,
+    "lat": 21.822718000000002
+  },
+  "BRPS": {
+    "name": "BRPS",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "BRR": {
+    "name": "BARAKAR",
+    "zone": "",
+    "state": "",
+    "lon": 86.818859,
+    "lat": 23.7416829
+  },
+  "BRYA": {
+    "name": "BARHIYA",
+    "zone": "",
+    "state": "",
+    "lon": 86.01507679999999,
+    "lat": 25.2832026
+  },
+  "BRZ": {
+    "name": "BARETA",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 75.69240260000001,
+    "lat": 29.859333900000003
+  },
+  "BSB": {
+    "name": "VARANASI JN",
+    "zone": "",
+    "state": "",
+    "lon": 82.986468,
+    "lat": 25.327281
+  },
+  "BSCP": {
+    "name": "BASKATWA B. H.",
+    "zone": "",
+    "state": "",
+    "lon": 85.366148,
+    "lat": 24.547613
+  },
+  "BSKH": {
+    "name": "Basukinath",
+    "zone": "ER",
+    "state": "Jharkhand",
+    "lon": 87.045099,
+    "lat": 24.388941000000003
+  },
+  "BSL": {
+    "name": "BHUSAVAL JN",
+    "zone": "",
+    "state": "",
+    "lon": 75.78867170000001,
+    "lat": 21.0472812
+  },
+  "BSP": {
+    "name": "BILASPUR JN",
+    "zone": "",
+    "state": "",
+    "lon": 82.167585,
+    "lat": 22.057473
+  },
+  "BTA": {
+    "name": "BIHTA",
+    "zone": "",
+    "state": "",
+    "lon": 84.8740874,
+    "lat": 25.560948600000003
+  },
+  "BTI": {
+    "name": "BHATINDA JN",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 74.932083,
+    "lat": 30.209488
+  },
+  "BUP": {
+    "name": "BARIARPUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.5740372229,
+    "lat": 25.2810286076
+  },
+  "BVQ": {
+    "name": "BHILAVDI",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.51678100000001,
+    "lat": 17.008048
+  },
+  "BWN": {
+    "name": "BARDDHAMAN JN",
+    "zone": "",
+    "state": "",
+    "lon": 87.87028099999999,
+    "lat": 23.249718
+  },
+  "BYT": {
+    "name": "BHATAPARA",
+    "zone": "",
+    "state": "",
+    "lon": 81.946062,
+    "lat": 21.732464
+  },
+  "BZLE": {
+    "name": "BAZARSAU",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 88.1828793,
+    "lat": 23.8757926
+  },
+  "CAM": {
+    "name": "CHHOTA AMBANA",
+    "zone": "",
+    "state": "",
+    "lon": 86.57461305,
+    "lat": 23.762753179999997
+  },
+  "CAR": {
+    "name": "CHUNAR",
+    "zone": "",
+    "state": "",
+    "lon": 82.874703,
+    "lat": 25.103351
+  },
+  "CBH": {
+    "name": "CHAUBE",
+    "zone": "",
+    "state": "",
+    "lon": 85.8160239368,
+    "lat": 24.2372952691
+  },
+  "CCH": {
+    "name": "CHINCHVAD",
+    "zone": "",
+    "state": "",
+    "lon": 73.79139199999999,
+    "lat": 18.638903
+  },
+  "CCK": {
+    "name": "CHICHAKI",
+    "zone": "",
+    "state": "",
+    "lon": 85.9917268481,
+    "lat": 24.053224666
+  },
+  "CDB": {
+    "name": "CHAUDHRIBANDH",
+    "zone": "",
+    "state": "",
+    "lon": 85.9464457367,
+    "lat": 24.1118528783
+  },
+  "CDMR": {
+    "name": "CHANDAULI MJHWR",
+    "zone": "",
+    "state": "",
+    "lon": 83.267724,
+    "lat": 25.261093
+  },
+  "CEME": {
+    "name": "CHEGRO",
+    "zone": "",
+    "state": "",
+    "lon": 85.964766012,
+    "lat": 24.0842485151
+  },
+  "CHI": {
+    "name": "CHIPLUN",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.522429,
+    "lat": 17.542507399999998
+  },
+  "CKP": {
+    "name": "CHAKRADHARPUR",
+    "zone": "",
+    "state": "",
+    "lon": 85.62777100000001,
+    "lat": 22.678979
+  },
+  "CLG": {
+    "name": "KAHALGAON",
+    "zone": "",
+    "state": "",
+    "lon": 87.2337518945,
+    "lat": 25.2621879424
+  },
+  "CNB": {
+    "name": "KANPUR CENTRAL",
+    "zone": "",
+    "state": "",
+    "lon": 80.350966,
+    "lat": 26.454240000000002
+  },
+  "CNI": {
+    "name": "CHANDIL JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.07210900000001,
+    "lat": 22.956014
+  },
+  "CNO": {
+    "name": "CANCONA",
+    "zone": "KR",
+    "state": "Goa",
+    "lon": 74.039454,
+    "lat": 15.006905999999999
+  },
+  "CPBH": {
+    "name": "CHIRAILA",
+    "zone": "",
+    "state": "",
+    "lon": 84.269003,
+    "lat": 24.863478
+  },
+  "CPH": {
+    "name": "CHAMPA",
+    "zone": "",
+    "state": "",
+    "lon": 82.665149,
+    "lat": 22.034731
+  },
+  "CPU": {
+    "name": "CHOPAN",
+    "zone": "ECR",
+    "state": "Uttar Pradesh",
+    "lon": 83.025843,
+    "lat": 24.51403
+  },
+  "CRJ": {
+    "name": "CHITTARANJAN",
+    "zone": "",
+    "state": "",
+    "lon": 86.878036,
+    "lat": 23.857138000000003
+  },
+  "CRP": {
+    "name": "CHANDRAPURA",
+    "zone": "",
+    "state": "",
+    "lon": 86.119775,
+    "lat": 23.755676
+  },
+  "CSMT": {
+    "name": "CSMT",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "CSN": {
+    "name": "CHALISGAON JN",
+    "zone": "",
+    "state": "",
+    "lon": 74.999049,
+    "lat": 20.464109
+  },
+  "CUK": {
+    "name": "CHURK",
+    "zone": "NCR",
+    "state": "Uttar Pradesh",
+    "lon": 83.1032006,
+    "lat": 24.6496787
+  },
+  "DAP": {
+    "name": "DAGMAGPUR",
+    "zone": "",
+    "state": "",
+    "lon": 82.800991,
+    "lat": 25.098881000000002
+  },
+  "DCX": {
+    "name": "DHANICHHA",
+    "zone": "",
+    "state": "",
+    "lon": 83.4908372314,
+    "lat": 25.2271654039
+  },
+  "DDCC": {
+    "name": "DDCC",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "DDU": {
+    "name": "DDU",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "DGG": {
+    "name": "DONGARGARH",
+    "zone": "",
+    "state": "",
+    "lon": 80.759857,
+    "lat": 21.185492
+  },
+  "DGHR": {
+    "name": "Deoghar",
+    "zone": "ER",
+    "state": "Jharkhand",
+    "lon": 86.69712126,
+    "lat": 24.51178242
+  },
+  "DGLE": {
+    "name": "DHULIAN GANGA",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 87.937644,
+    "lat": 24.672086
+  },
+  "DGO": {
+    "name": "DURGAUTI",
+    "zone": "",
+    "state": "",
+    "lon": 83.539684,
+    "lat": 25.207897000000003
+  },
+  "DGR": {
+    "name": "DURGAPUR",
+    "zone": "",
+    "state": "",
+    "lon": 87.297902,
+    "lat": 23.495046000000002
+  },
+  "DHN": {
+    "name": "DHANBAD JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.428956,
+    "lat": 23.790966
+  },
+  "DIVA": {
+    "name": "DIVA",
+    "zone": "",
+    "state": "",
+    "lon": 73.041905,
+    "lat": 19.188394
+  },
+  "DLW": {
+    "name": "DILWA",
+    "zone": "",
+    "state": "",
+    "lon": 85.41970863,
+    "lat": 24.53731788
+  },
+  "DMN": {
+    "name": "DHAMANGAON",
+    "zone": "",
+    "state": "",
+    "lon": 78.138054,
+    "lat": 20.784674000000003
+  },
+  "DMW": {
+    "name": "Dalmau Junction",
+    "zone": "NR",
+    "state": "Uttar Pradesh",
+    "lon": 81.05365,
+    "lat": 26.075249999999997
+  },
+  "DNR": {
+    "name": "DANAPUR",
+    "zone": "",
+    "state": "",
+    "lon": 85.044629,
+    "lat": 25.581921
+  },
+  "DNRE": {
+    "name": "DHANAURI",
+    "zone": "",
+    "state": "",
+    "lon": 86.1591750293,
+    "lat": 25.1719686608
+  },
+  "DOKM": {
+    "name": "DOKRA HALT",
+    "zone": "",
+    "state": "",
+    "lon": 86.480808,
+    "lat": 23.782884
+  },
+  "DOL": {
+    "name": "DHOLI",
+    "zone": "",
+    "state": "",
+    "lon": 85.562495,
+    "lat": 25.976952
+  },
+  "DORD": {
+    "name": "DEO ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 84.5634225305,
+    "lat": 24.823073676299998
+  },
+  "DOS": {
+    "name": "DEHRI ON SONE",
+    "zone": "",
+    "state": "",
+    "lon": 84.185434,
+    "lat": 24.914894999999998
+  },
+  "DR": {
+    "name": "MUMBAI DADAR CENTRAL",
+    "zone": "",
+    "state": "",
+    "lon": 72.842972,
+    "lat": 19.017179
+  },
+  "DRH": {
+    "name": "DHARHARA",
+    "zone": "",
+    "state": "",
+    "lon": 86.4115380682,
+    "lat": 25.2578934114
+  },
+  "DSME": {
+    "name": "DASARA",
+    "zone": "",
+    "state": "",
+    "lon": 85.790855545,
+    "lat": 24.274602265600002
+  },
+  "DSS": {
+    "name": "DALSINGH SARAI",
+    "zone": "",
+    "state": "",
+    "lon": 85.84146519999999,
+    "lat": 25.6647486
+  },
+  "DUMK": {
+    "name": "Dumka",
+    "zone": "ER",
+    "state": "Jharkhand",
+    "lon": 87.254975,
+    "lat": 24.289527
+  },
+  "DURG": {
+    "name": "DURG",
+    "zone": "",
+    "state": "",
+    "lon": 81.291837,
+    "lat": 21.200326999999998
+  },
+  "DVL": {
+    "name": "DEVLALI",
+    "zone": "",
+    "state": "",
+    "lon": 73.83729,
+    "lat": 19.897509
+  },
+  "EKC": {
+    "name": "EKCHARI",
+    "zone": "",
+    "state": "",
+    "lon": 87.2138658521,
+    "lat": 25.227623048199998
+  },
+  "FDK": {
+    "name": "FARIDKOT",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 74.76137999999999,
+    "lat": 30.682857
+  },
+  "FUT": {
+    "name": "FATWA",
+    "zone": "",
+    "state": "",
+    "lon": 85.305488,
+    "lat": 25.50144
+  },
+  "FZR": {
+    "name": "FIROZPUR CANT",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 74.61843900000001,
+    "lat": 30.942486
+  },
+  "G": {
+    "name": "GONDIA JN",
+    "zone": "",
+    "state": "",
+    "lon": 80.190842,
+    "lat": 21.462435
+  },
+  "GAE": {
+    "name": "GAIPURA",
+    "zone": "",
+    "state": "",
+    "lon": 82.38624899999999,
+    "lat": 25.16045
+  },
+  "GAG": {
+    "name": "GANGAGHAT",
+    "zone": "",
+    "state": "",
+    "lon": 85.5070501038,
+    "lat": 23.3613982411
+  },
+  "GAP": {
+    "name": "GURPA",
+    "zone": "",
+    "state": "",
+    "lon": 85.29708,
+    "lat": 24.562542
+  },
+  "GAQ": {
+    "name": "GANJ KHAWAJA",
+    "zone": "",
+    "state": "",
+    "lon": 83.18436299999999,
+    "lat": 25.273922000000002
+  },
+  "GATD": {
+    "name": "Gautamdhara",
+    "zone": "SER",
+    "state": "Jharkhand",
+    "lon": 85.6329945703,
+    "lat": 23.3498809788
+  },
+  "GAYA": {
+    "name": "GAYA JN",
+    "zone": "",
+    "state": "",
+    "lon": 84.999294,
+    "lat": 24.803978
+  },
+  "GGA": {
+    "name": "GHOGA",
+    "zone": "",
+    "state": "",
+    "lon": 87.16086164,
+    "lat": 25.2103054225
+  },
+  "GHR": {
+    "name": "GIDHAUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.324005,
+    "lat": 24.856169
+  },
+  "GJD": {
+    "name": "GUJHANDI",
+    "zone": "",
+    "state": "",
+    "lon": 85.463683,
+    "lat": 24.498121
+  },
+  "GJUT": {
+    "name": "GANGSAR JAITU",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 74.87951100000001,
+    "lat": 30.445082000000003
+  },
+  "GLI": {
+    "name": "GALSI",
+    "zone": "",
+    "state": "",
+    "lon": 87.681236,
+    "lat": 23.358032
+  },
+  "GMO": {
+    "name": "GOMOH JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.14823,
+    "lat": 23.873106
+  },
+  "GNA": {
+    "name": "GONEANA",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 74.90948,
+    "lat": 30.318715
+  },
+  "GNK": {
+    "name": "Garhnokha",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 84.12283778,
+    "lat": 25.09724423
+  },
+  "GNO": {
+    "name": "GOREGAON ROAD",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.30253,
+    "lat": 18.162498
+  },
+  "GP": {
+    "name": "RAJ GANGPUR",
+    "zone": "",
+    "state": "",
+    "lon": 84.58205099999999,
+    "lat": 22.186062000000003
+  },
+  "GQN": {
+    "name": "Garhani",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 84.5696156628,
+    "lat": 25.4118931462
+  },
+  "GRBH": {
+    "name": "GAREA BIHAR",
+    "zone": "",
+    "state": "",
+    "lon": 85.9155275354,
+    "lat": 24.1289485964
+  },
+  "GRMA": {
+    "name": "Ghormara",
+    "zone": "ER",
+    "state": "Jharkhand",
+    "lon": 86.86392,
+    "lat": 24.442298
+  },
+  "GRMR": {
+    "name": "Garhi Manikpur",
+    "zone": "NR",
+    "state": "Uttar Pradesh",
+    "lon": 81.40315299999999,
+    "lat": 25.786329
+  },
+  "GRRU": {
+    "name": "GURARU",
+    "zone": "",
+    "state": "",
+    "lon": 84.791831,
+    "lat": 24.811113
+  },
+  "GTS": {
+    "name": "GHATSILA",
+    "zone": "",
+    "state": "",
+    "lon": 86.479768,
+    "lat": 22.58616
+  },
+  "GZH": {
+    "name": "GULZARBAGH",
+    "zone": "",
+    "state": "",
+    "lon": 85.205232,
+    "lat": 25.597542
+  },
+  "HRE": {
+    "name": "HIRODIH",
+    "zone": "",
+    "state": "",
+    "lon": 85.596658,
+    "lat": 24.38304
+  },
+  "HRT": {
+    "name": "Harnaut",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 85.5407224109,
+    "lat": 25.371762836200002
+  },
+  "HSDA": {
+    "name": "Hansdiha",
+    "zone": "",
+    "state": "",
+    "lon": 87.0849798193,
+    "lat": 24.6141943022
+  },
+  "HTE": {
+    "name": "HATIA",
+    "zone": "",
+    "state": "",
+    "lon": 85.308218,
+    "lat": 23.311612999999998
+  },
+  "HTK": {
+    "name": "HATKANAGALE",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.42206700000001,
+    "lat": 16.748424
+  },
+  "HTZ": {
+    "name": "HATHIDAH JN",
+    "zone": "",
+    "state": "",
+    "lon": 85.987826,
+    "lat": 25.367027
+  },
+  "HWH": {
+    "name": "HOWRAH JN",
+    "zone": "",
+    "state": "",
+    "lon": 88.34099900000001,
+    "lat": 22.584077999999998
+  },
+  "HZD": {
+    "name": "HAZARIBAGH ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 85.892035,
+    "lat": 24.174583
+  },
+  "IGP": {
+    "name": "IGATPURI",
+    "zone": "",
+    "state": "",
+    "lon": 73.56237899999999,
+    "lat": 19.694053
+  },
+  "IMGE": {
+    "name": "ISMAILPUR",
+    "zone": "",
+    "state": "",
+    "lon": 84.723433,
+    "lat": 24.815523000000002
+  },
+  "JAA": {
+    "name": "JHALIDA",
+    "zone": "",
+    "state": "",
+    "lon": 85.97528199999999,
+    "lat": 23.370005
+  },
+  "JAJ": {
+    "name": "JHAJHA",
+    "zone": "",
+    "state": "",
+    "lon": 86.399854,
+    "lat": 24.779456
+  },
+  "JHG": {
+    "name": "JHINGURA",
+    "zone": "",
+    "state": "",
+    "lon": 82.6513464526,
+    "lat": 25.124474674400002
+  },
+  "JHL": {
+    "name": "JAKHAL JN",
+    "zone": "NR",
+    "state": "Haryana",
+    "lon": 75.8245009833,
+    "lat": 29.8018131127
+  },
+  "JHN": {
+    "name": "JAKHIM",
+    "zone": "",
+    "state": "",
+    "lon": 84.52567784239999,
+    "lat": 24.8288034748
+  },
+  "JIA": {
+    "name": "JIGNA",
+    "zone": "",
+    "state": "",
+    "lon": 82.32555500000001,
+    "lat": 25.157891
+  },
+  "JIND": {
+    "name": "JIND JN",
+    "zone": "NR",
+    "state": "Haryana",
+    "lon": 76.28961699999999,
+    "lat": 29.328875999999998
+  },
+  "JITE": {
+    "name": "JITE",
+    "zone": "",
+    "state": "",
+    "lon": 73.119827,
+    "lat": 18.842284
+  },
+  "JJR": {
+    "name": "JEJURI",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.171451,
+    "lat": 18.286557
+  },
+  "JL": {
+    "name": "JALGAON JN",
+    "zone": "",
+    "state": "",
+    "lon": 75.56287499999999,
+    "lat": 21.018114999999998
+  },
+  "JM": {
+    "name": "JALAMB JN",
+    "zone": "",
+    "state": "",
+    "lon": 76.573236,
+    "lat": 20.813007000000002
+  },
+  "JMP": {
+    "name": "JAMALPUR JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.492285,
+    "lat": 25.313906
+  },
+  "JMT": {
+    "name": "JAMTARA",
+    "zone": "",
+    "state": "",
+    "lon": 86.805183,
+    "lat": 23.958904
+  },
+  "JMU": {
+    "name": "JAMUI",
+    "zone": "",
+    "state": "",
+    "lon": 86.25477500000001,
+    "lat": 24.971949
+  },
+  "JON": {
+    "name": "JONHA",
+    "zone": "",
+    "state": "",
+    "lon": 85.6089136389,
+    "lat": 23.3589592105
+  },
+  "JPD": {
+    "name": "Jalalpur Dhai",
+    "zone": "?",
+    "state": "Uttar Pradesh",
+    "lon": 81.13597700000001,
+    "lat": 26.021201
+  },
+  "JRLE": {
+    "name": "JANGIPUR ROAD",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 88.04076,
+    "lat": 24.459515
+  },
+  "JSG": {
+    "name": "JHARSUGUDA JN",
+    "zone": "",
+    "state": "",
+    "lon": 84.017427,
+    "lat": 21.862274
+  },
+  "JSME": {
+    "name": "JASIDIH JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.644255,
+    "lat": 24.514517
+  },
+  "JSP": {
+    "name": "JAYASINGPUR",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.551613,
+    "lat": 16.791339
+  },
+  "KAN": {
+    "name": "KHANA JN",
+    "zone": "",
+    "state": "",
+    "lon": 87.769547,
+    "lat": 23.320577
+  },
+  "KAO": {
+    "name": "KALUBATHAN",
+    "zone": "",
+    "state": "",
+    "lon": 86.661294,
+    "lat": 23.758149
+  },
+  "KAWR": {
+    "name": "KARWAR",
+    "zone": "KR",
+    "state": "Karnataka",
+    "lon": 74.183139,
+    "lat": 14.821387
+  },
+  "KBQ": {
+    "name": "KUMRABAD ROHINI",
+    "zone": "",
+    "state": "",
+    "lon": 86.64534800000001,
+    "lat": 24.467308
+  },
+  "KCN": {
+    "name": "KARCHANA",
+    "zone": "",
+    "state": "",
+    "lon": 81.916127,
+    "lat": 25.313666
+  },
+  "KEI": {
+    "name": "KASHI",
+    "zone": "",
+    "state": "",
+    "lon": 83.031939,
+    "lat": 25.326563999999998
+  },
+  "KFA": {
+    "name": "KOPARIA",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 86.59816,
+    "lat": 25.661041
+  },
+  "KFD": {
+    "name": "KARANJADI",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.404252,
+    "lat": 17.998115
+  },
+  "KGG": {
+    "name": "KHAGARIA JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.46525100000001,
+    "lat": 25.505891
+  },
+  "KGLE": {
+    "name": "KHAGRAGHAT ROAD",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 88.22648099999999,
+    "lat": 24.106842
+  },
+  "KGP": {
+    "name": "KHARAGPUR JN",
+    "zone": "",
+    "state": "",
+    "lon": 87.32845599999999,
+    "lat": 22.341431999999998
+  },
+  "KHED": {
+    "name": "KHED",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.40881499999999,
+    "lat": 17.712059
+  },
+  "KHNM": {
+    "name": "Kunda Harnamganj",
+    "zone": "NR",
+    "state": "Uttar Pradesh",
+    "lon": 81.509547,
+    "lat": 25.714175
+  },
+  "KHRY": {
+    "name": "KHAIRAHI",
+    "zone": "NCR",
+    "state": "Uttar Pradesh",
+    "lon": 82.9857744763,
+    "lat": 24.8020366077
+  },
+  "KHS": {
+    "name": "KHARSIA",
+    "zone": "",
+    "state": "",
+    "lon": 83.102414,
+    "lat": 21.99178
+  },
+  "KITA": {
+    "name": "KITA",
+    "zone": "",
+    "state": "",
+    "lon": 85.76424803159999,
+    "lat": 23.364884802800002
+  },
+  "KIUL": {
+    "name": "KIUL JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.106198,
+    "lat": 25.171504
+  },
+  "KJH": {
+    "name": "KAJRA",
+    "zone": "",
+    "state": "",
+    "lon": 86.261571,
+    "lat": 25.182766
+  },
+  "KKP": {
+    "name": "KOT KAPURA",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 74.818173,
+    "lat": 30.578495999999998
+  },
+  "KKW": {
+    "name": "KANKAVALI",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.71987089999999,
+    "lat": 16.2587773
+  },
+  "KLMG": {
+    "name": "KALAMBOLI GOODS",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 73.11494900000001,
+    "lat": 19.035116
+  },
+  "KMGE": {
+    "name": "KUMAHU",
+    "zone": "",
+    "state": "",
+    "lon": 83.946305,
+    "lat": 24.976944
+  },
+  "KMME": {
+    "name": "KUMARDUBI",
+    "zone": "",
+    "state": "",
+    "lon": 86.794065,
+    "lat": 23.747453
+  },
+  "KMS": {
+    "name": "KARAMNASA",
+    "zone": "",
+    "state": "",
+    "lon": 83.430892,
+    "lat": 25.239738
+  },
+  "KOL": {
+    "name": "KOLAD",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.223871,
+    "lat": 18.392294
+  },
+  "KOO": {
+    "name": "KHUSROPUR",
+    "zone": "",
+    "state": "",
+    "lon": 85.387309,
+    "lat": 25.484893
+  },
+  "KOP": {
+    "name": "C SHAHU M RAJ KOLHAPUR TERM",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.237695,
+    "lat": 16.70257
+  },
+  "KOV": {
+    "name": "KIRLOSKARVADI",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.41635799999999,
+    "lat": 17.084152
+  },
+  "KPG": {
+    "name": "KOPARGAON",
+    "zone": "",
+    "state": "",
+    "lon": 74.503328,
+    "lat": 19.902943
+  },
+  "KPK": {
+    "name": "KALIPAHARI",
+    "zone": "",
+    "state": "",
+    "lon": 87.01593,
+    "lat": 23.6652
+  },
+  "KPRD": {
+    "name": "KALYANPUR ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 86.5806353711,
+    "lat": 25.275564886399998
+  },
+  "KQR": {
+    "name": "KODERMA",
+    "zone": "",
+    "state": "",
+    "lon": 85.52945799999999,
+    "lat": 24.434741000000002
+  },
+  "KRBP": {
+    "name": "KHUDIRAM B PUSA",
+    "zone": "",
+    "state": "",
+    "lon": 85.672677,
+    "lat": 25.906434
+  },
+  "KRD": {
+    "name": "KARAD",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.215686,
+    "lat": 17.310011
+  },
+  "KRG": {
+    "name": "KOREGAON",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.147622,
+    "lat": 17.690976
+  },
+  "KRMB": {
+    "name": "KARMABAD BH",
+    "zone": "",
+    "state": "",
+    "lon": 85.973866,
+    "lat": 24.07875
+  },
+  "KRMI": {
+    "name": "KARMALI",
+    "zone": "KR",
+    "state": "Goa",
+    "lon": 73.9246644,
+    "lat": 15.490212900000001
+  },
+  "KRPN": {
+    "name": "KRPN",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "KSHR": {
+    "name": "KESHWARI",
+    "zone": "",
+    "state": "",
+    "lon": 85.86420199999999,
+    "lat": 24.194872999999998
+  },
+  "KSRA": {
+    "name": "KASARA",
+    "zone": "",
+    "state": "",
+    "lon": 73.472003,
+    "lat": 19.647159
+  },
+  "KSTA": {
+    "name": "KASTHA",
+    "zone": "",
+    "state": "",
+    "lon": 84.921751,
+    "lat": 24.802484
+  },
+  "KSX": {
+    "name": "KOTSHILA",
+    "zone": "",
+    "state": "",
+    "lon": 86.079548,
+    "lat": 23.411691
+  },
+  "KTH": {
+    "name": "KATRASGARH",
+    "zone": "",
+    "state": "",
+    "lon": 86.302399,
+    "lat": 23.795757000000002
+  },
+  "KTJ": {
+    "name": "KHALTIPUR",
+    "zone": "",
+    "state": "",
+    "lon": 88.021646,
+    "lat": 24.875742000000002
+  },
+  "KTQ": {
+    "name": "KUDRA",
+    "zone": "",
+    "state": "",
+    "lon": 83.79337100000001,
+    "lat": 25.048552
+  },
+  "KUDL": {
+    "name": "KUDAL",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.67813000000001,
+    "lat": 16.017651
+  },
+  "KVD": {
+    "name": "KHURMABAD ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 83.848303,
+    "lat": 25.021489000000003
+  },
+  "KWAE": {
+    "name": "KATWA",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 88.124085,
+    "lat": 23.640315
+  },
+  "KWD": {
+    "name": "KARWANDIA",
+    "zone": "",
+    "state": "",
+    "lon": 84.084599,
+    "lat": 24.953195
+  },
+  "KWO": {
+    "name": "KARAUTA",
+    "zone": "",
+    "state": "",
+    "lon": 85.46824000000001,
+    "lat": 25.468639
+  },
+  "KYN": {
+    "name": "KALYAN JN",
+    "zone": "",
+    "state": "",
+    "lon": 73.12974,
+    "lat": 19.234716000000002
+  },
+  "KZW": {
+    "name": "KATAR SINGHWALA",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 75.01084399999999,
+    "lat": 30.154130000000002
+  },
+  "LBZ": {
+    "name": "LALBAG BH",
+    "zone": "",
+    "state": "",
+    "lon": 85.446702,
+    "lat": 24.509662
+  },
+  "LGO": {
+    "name": "LalgopalGanj",
+    "zone": "NR",
+    "state": "Uttar Pradesh",
+    "lon": 81.630185,
+    "lat": 25.642195
+  },
+  "LKR": {
+    "name": "LUCKEESARAI JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.093210587,
+    "lat": 25.1716617005
+  },
+  "LLJ": {
+    "name": "LalGanj",
+    "zone": "NR",
+    "state": "Uttar Pradesh",
+    "lon": 80.973175,
+    "lat": 26.172392000000002
+  },
+  "LNL": {
+    "name": "LONAVALA",
+    "zone": "",
+    "state": "",
+    "lon": 73.407657,
+    "lat": 18.748883
+  },
+  "LNN": {
+    "name": "LONAND",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.190477,
+    "lat": 18.040769
+  },
+  "LRB": {
+    "name": "LARABAD",
+    "zone": "",
+    "state": "",
+    "lon": 85.562123,
+    "lat": 24.407020999999997
+  },
+  "LTT": {
+    "name": "LOKMANYA TILAK TERM",
+    "zone": "",
+    "state": "",
+    "lon": 72.89173899999999,
+    "lat": 19.070320000000002
+  },
+  "LUSA": {
+    "name": "LUSA",
+    "zone": "NCR",
+    "state": "Uttar Pradesh",
+    "lon": 82.843318,
+    "lat": 24.876545999999998
+  },
+  "MAO": {
+    "name": "MADGAON",
+    "zone": "KR",
+    "state": "Goa",
+    "lon": 73.97072399999999,
+    "lat": 15.267911000000002
+  },
+  "MAUR": {
+    "name": "MAUR",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 75.22772,
+    "lat": 30.062745999999997
+  },
+  "MDLE": {
+    "name": "Mandar Hill",
+    "zone": "ER",
+    "state": "Bihar",
+    "lon": 87.02615830570001,
+    "lat": 24.8060780645
+  },
+  "MDP": {
+    "name": "MADHUPUR JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.642183,
+    "lat": 24.270633
+  },
+  "MFP": {
+    "name": "MUZAFFARPUR JN",
+    "zone": "",
+    "state": "",
+    "lon": 85.378006,
+    "lat": 26.122311
+  },
+  "MGLE": {
+    "name": "MANIGRAM",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 88.107881626,
+    "lat": 24.3428549076
+  },
+  "MJA": {
+    "name": "MEJA ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 82.089337,
+    "lat": 25.221545
+  },
+  "MKA": {
+    "name": "MOKAMEH JN",
+    "zone": "",
+    "state": "",
+    "lon": 85.91304899999999,
+    "lat": 25.391885
+  },
+  "MKU": {
+    "name": "MALKAPUR",
+    "zone": "",
+    "state": "",
+    "lon": 76.202946,
+    "lat": 20.891974
+  },
+  "MLDT": {
+    "name": "MALDA TOWN",
+    "zone": "",
+    "state": "",
+    "lon": 88.130338,
+    "lat": 25.015659
+  },
+  "MMR": {
+    "name": "MANMAD JN",
+    "zone": "",
+    "state": "",
+    "lon": 74.438305,
+    "lat": 20.249887
+  },
+  "MMU": {
+    "name": "MUGMA",
+    "zone": "",
+    "state": "",
+    "lon": 86.747614,
+    "lat": 23.751414
+  },
+  "MNAE": {
+    "name": "MANKAR",
+    "zone": "",
+    "state": "",
+    "lon": 87.555822,
+    "lat": 23.420373
+  },
+  "MNE": {
+    "name": "MANSI JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.554446,
+    "lat": 25.509398
+  },
+  "MNF": {
+    "name": "MANDA ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 82.236678,
+    "lat": 25.162718
+  },
+  "MNI": {
+    "name": "MANGAON",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.275679,
+    "lat": 18.247286000000003
+  },
+  "MNP": {
+    "name": "MANANPUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.15540512449999,
+    "lat": 25.1049319287
+  },
+  "MPO": {
+    "name": "MANPUR JN",
+    "zone": "",
+    "state": "",
+    "lon": 85.044738,
+    "lat": 24.807111000000003
+  },
+  "MRJ": {
+    "name": "MIRAJ JN",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.638839,
+    "lat": 16.819946
+  },
+  "MRQ": {
+    "name": "MATARI",
+    "zone": "",
+    "state": "",
+    "lon": 86.239035,
+    "lat": 23.840519
+  },
+  "MSDN": {
+    "name": "MASUDAN",
+    "zone": "",
+    "state": "",
+    "lon": 86.3578830731,
+    "lat": 25.2352713892
+  },
+  "MSR": {
+    "name": "MASUR",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.14420899999999,
+    "lat": 17.404241
+  },
+  "MSZ": {
+    "name": "MANSA",
+    "zone": "NR",
+    "state": "Punjab",
+    "lon": 75.402584,
+    "lat": 29.989694999999998
+  },
+  "MTGE": {
+    "name": "MUTHANI",
+    "zone": "",
+    "state": "",
+    "lon": 83.61914300000001,
+    "lat": 25.173236999999997
+  },
+  "MURI": {
+    "name": "MURI",
+    "zone": "",
+    "state": "",
+    "lon": 85.8669906885,
+    "lat": 23.376284371
+  },
+  "MUW": {
+    "name": "MATHURAPUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.631692,
+    "lat": 24.386518000000002
+  },
+  "MZC": {
+    "name": "MIRZA CHEUKI",
+    "zone": "",
+    "state": "",
+    "lon": 87.4979796002,
+    "lat": 25.2587767836
+  },
+  "MZP": {
+    "name": "MIRZAPUR",
+    "zone": "",
+    "state": "",
+    "lon": 82.56986900000001,
+    "lat": 25.13435
+  },
+  "MZR": {
+    "name": "MURTAJAPUR",
+    "zone": "",
+    "state": "",
+    "lon": 77.35482499999999,
+    "lat": 20.736468000000002
+  },
+  "NAN": {
+    "name": "NANDGAON ROAD",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.73056000000001,
+    "lat": 16.387453999999998
+  },
+  "NAT": {
+    "name": "NATHNAGAR",
+    "zone": "",
+    "state": "",
+    "lon": 86.935373,
+    "lat": 25.237052000000002
+  },
+  "NBJU": {
+    "name": "NBJU",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "NDAE": {
+    "name": "NABADWIP DHAM",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 88.356472,
+    "lat": 23.396593
+  },
+  "NFK": {
+    "name": "NEW FARAKKA JN",
+    "zone": "",
+    "state": "",
+    "lon": 87.915236,
+    "lat": 24.794558
+  },
+  "NGP": {
+    "name": "NAGPUR",
+    "zone": "",
+    "state": "",
+    "lon": 79.089004,
+    "lat": 21.153567
+  },
+  "NGY": {
+    "name": "NATH GANJ",
+    "zone": "",
+    "state": "",
+    "lon": 85.385094,
+    "lat": 24.545616
+  },
+  "NILE": {
+    "name": "NIMTITA",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 88.00764,
+    "lat": 24.625338
+  },
+  "NIRA": {
+    "name": "NIRA",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.20908244200001,
+    "lat": 18.1049649229
+  },
+  "NIV": {
+    "name": "NIVASAR",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.454552,
+    "lat": 16.946588000000002
+  },
+  "NK": {
+    "name": "NASIK ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 73.841897,
+    "lat": 19.947627
+  },
+  "NKM": {
+    "name": "NAMKON",
+    "zone": "",
+    "state": "",
+    "lon": 85.37667200000001,
+    "lat": 23.351755
+  },
+  "NLD": {
+    "name": "Nalanda",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 85.46277400000001,
+    "lat": 25.122359
+  },
+  "NMG": {
+    "name": "NIMIAGHAT",
+    "zone": "",
+    "state": "",
+    "lon": 86.07621300000001,
+    "lat": 23.932092
+  },
+  "NMGT": {
+    "name": "NIMSHIRGAON TAMDALGE",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.486113,
+    "lat": 16.769023999999998
+  },
+  "NN": {
+    "name": "NANDURA",
+    "zone": "",
+    "state": "",
+    "lon": 76.46015799999999,
+    "lat": 20.838889
+  },
+  "NNHT": {
+    "name": "NNHT",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "NPJE": {
+    "name": "NICHITPUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.28776500000001,
+    "lat": 23.825908
+  },
+  "NRW": {
+    "name": "NARWANA JN",
+    "zone": "NR",
+    "state": "Haryana",
+    "lon": 76.109286,
+    "lat": 29.588632
+  },
+  "NYN": {
+    "name": "NAINI",
+    "zone": "",
+    "state": "",
+    "lon": 81.86004199999999,
+    "lat": 25.393138
+  },
+  "ON": {
+    "name": "UNNAO JN",
+    "zone": "",
+    "state": "",
+    "lon": 80.486199,
+    "lat": 26.548354
+  },
+  "OYR": {
+    "name": "WARIA",
+    "zone": "",
+    "state": "",
+    "lon": 87.246177,
+    "lat": 23.537562
+  },
+  "PAJ": {
+    "name": "PARAJ",
+    "zone": "",
+    "state": "",
+    "lon": 87.62750500000001,
+    "lat": 23.387863
+  },
+  "PAN": {
+    "name": "PANAGARH",
+    "zone": "",
+    "state": "",
+    "lon": 87.439587,
+    "lat": 23.443034
+  },
+  "PEH": {
+    "name": "Pathardih Junction",
+    "zone": "ECR",
+    "state": "Jharkhand",
+    "lon": 86.4345602,
+    "lat": 23.675524600000003
+  },
+  "PEN": {
+    "name": "PEN",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 73.0867978516,
+    "lat": 18.735604455900003
+  },
+  "PERN": {
+    "name": "PERNEM",
+    "zone": "KR",
+    "state": "Goa",
+    "lon": 73.81653700000001,
+    "lat": 15.707894
+  },
+  "PES": {
+    "name": "PHESAR",
+    "zone": "",
+    "state": "",
+    "lon": 84.41808499999999,
+    "lat": 24.845489
+  },
+  "PFM": {
+    "name": "PHAPHAMAU JN",
+    "zone": "NR",
+    "state": "Uttar Pradesh",
+    "lon": 81.866406,
+    "lat": 25.524255999999998
+  },
+  "PHE": {
+    "name": "PAHALEJA HALT",
+    "zone": "",
+    "state": "",
+    "lon": 84.144817,
+    "lat": 24.932644
+  },
+  "PIRO": {
+    "name": "Piro",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 84.4205444342,
+    "lat": 25.321358352999997
+  },
+  "PKA": {
+    "name": "PRADHANKHUNTA",
+    "zone": "",
+    "state": "",
+    "lon": 86.515977,
+    "lat": 23.772589999999997
+  },
+  "PKR": {
+    "name": "PAKUR",
+    "zone": "",
+    "state": "",
+    "lon": 87.856054,
+    "lat": 24.638002
+  },
+  "PLJE": {
+    "name": "PHULWARTANR",
+    "zone": "",
+    "state": "",
+    "lon": 86.226577,
+    "lat": 23.77515
+  },
+  "PLO": {
+    "name": "PULGAON JN",
+    "zone": "",
+    "state": "",
+    "lon": 78.318111,
+    "lat": 20.726734
+  },
+  "PNBE": {
+    "name": "PATNA JN",
+    "zone": "",
+    "state": "",
+    "lon": 85.136824,
+    "lat": 25.60256
+  },
+  "PNC": {
+    "name": "PATNA SAHEB",
+    "zone": "",
+    "state": "",
+    "lon": 85.230942,
+    "lat": 25.585856
+  },
+  "PNME": {
+    "name": "PARASNATH",
+    "zone": "",
+    "state": "",
+    "lon": 86.037862,
+    "lat": 23.987971
+  },
+  "PNVL": {
+    "name": "PANVEL",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 73.121756,
+    "lat": 18.990918999999998
+  },
+  "PNW": {
+    "name": "PUNDHAG",
+    "zone": "",
+    "state": "",
+    "lon": 86.08957600000001,
+    "lat": 23.508909
+  },
+  "PPT": {
+    "name": "PIRPAINTI",
+    "zone": "",
+    "state": "",
+    "lon": 87.4218244568,
+    "lat": 25.2903753934
+  },
+  "PRE": {
+    "name": "PAHARA",
+    "zone": "",
+    "state": "",
+    "lon": 82.7247816913,
+    "lat": 25.1197842638
+  },
+  "PRG": {
+    "name": "PRAYAG",
+    "zone": "NR",
+    "state": "Uttar Pradesh",
+    "lon": 81.867081,
+    "lat": 25.467939
+  },
+  "PRP": {
+    "name": "PAHARPUR",
+    "zone": "",
+    "state": "",
+    "lon": 85.204571,
+    "lat": 24.624931999999998
+  },
+  "PRR": {
+    "name": "PURULIA JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.37787,
+    "lat": 23.324911
+  },
+  "PRY": {
+    "name": "PARAIYA",
+    "zone": "",
+    "state": "",
+    "lon": 84.85079200000001,
+    "lat": 24.809464
+  },
+  "PRYJ": {
+    "name": "PRYJ",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "PSB": {
+    "name": "PARSABAD",
+    "zone": "",
+    "state": "",
+    "lon": 85.73873,
+    "lat": 24.307559
+  },
+  "PSE": {
+    "name": "PUSAULI",
+    "zone": "",
+    "state": "",
+    "lon": 83.72151,
+    "lat": 25.097235
+  },
+  "PUNE": {
+    "name": "PUNE JN",
+    "zone": "",
+    "state": "",
+    "lon": 73.873086,
+    "lat": 18.529378
+  },
+  "PYGS": {
+    "name": "PYGS",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "R": {
+    "name": "RAIPUR JN",
+    "zone": "",
+    "state": "",
+    "lon": 81.629328,
+    "lat": 21.256462000000003
+  },
+  "RAJP": {
+    "name": "RAJAPUR ROAD",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.626565,
+    "lat": 16.635175
+  },
+  "RBH": {
+    "name": "RAJBANDH",
+    "zone": "",
+    "state": "",
+    "lon": 87.372314,
+    "lat": 23.476136
+  },
+  "RDF": {
+    "name": "RADHAGAON",
+    "zone": "",
+    "state": "",
+    "lon": 86.08906499999999,
+    "lat": 23.59787
+  },
+  "RFJ": {
+    "name": "RAFIGANJ",
+    "zone": "",
+    "state": "",
+    "lon": 84.634804,
+    "lat": 24.819694000000002
+  },
+  "RGD": {
+    "name": "Rajgir",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 85.41469699999999,
+    "lat": 25.033068999999998
+  },
+  "RIG": {
+    "name": "RAIGARH",
+    "zone": "",
+    "state": "",
+    "lon": 83.39067,
+    "lat": 21.891288999999997
+  },
+  "RJB": {
+    "name": "RAJABERA",
+    "zone": "",
+    "state": "",
+    "lon": 86.080936,
+    "lat": 23.751105
+  },
+  "RJN": {
+    "name": "RAJ NANDGAON",
+    "zone": "",
+    "state": "",
+    "lon": 81.039019,
+    "lat": 21.101186000000002
+  },
+  "RJPB": {
+    "name": "RAJENDRA NAGAR BIHAR",
+    "zone": "",
+    "state": "",
+    "lon": 85.162449,
+    "lat": 25.603351
+  },
+  "RMP": {
+    "name": "RAHIMATPUR",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.17217,
+    "lat": 17.612152
+  },
+  "RN": {
+    "name": "RATNAGIRI",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.356938,
+    "lat": 17.002793
+  },
+  "RNC": {
+    "name": "RANCHI",
+    "zone": "",
+    "state": "",
+    "lon": 85.33352,
+    "lat": 23.348811
+  },
+  "RNG": {
+    "name": "RANIGANJ",
+    "zone": "",
+    "state": "",
+    "lon": 87.11698,
+    "lat": 23.602851
+  },
+  "ROHA": {
+    "name": "ROHA",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 73.12357712000001,
+    "lat": 18.44649043
+  },
+  "ROU": {
+    "name": "ROURKELA",
+    "zone": "",
+    "state": "",
+    "lon": 84.86313200000001,
+    "lat": 22.22844
+  },
+  "RPH": {
+    "name": "RAMPUR HAT",
+    "zone": "",
+    "state": "",
+    "lon": 87.78214700000001,
+    "lat": 24.179797
+  },
+  "RPUR": {
+    "name": "RATANPUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.57608,
+    "lat": 25.279794000000003
+  },
+  "RRS": {
+    "name": "Raghuraj Singh",
+    "zone": "NR",
+    "state": "Uttar Pradesh",
+    "lon": 80.87966899999999,
+    "lat": 26.255836
+  },
+  "SALE": {
+    "name": "SALAR",
+    "zone": "ER",
+    "state": "West Bengal",
+    "lon": 88.111097,
+    "lat": 23.774579
+  },
+  "SAPE": {
+    "name": "SAPE WAMNE",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.356471,
+    "lat": 18.085549
+  },
+  "SBDR": {
+    "name": "SBDR",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "SBG": {
+    "name": "SAHIBGANJ JN",
+    "zone": "",
+    "state": "",
+    "lon": 87.63457700000001,
+    "lat": 25.241391999999998
+  },
+  "SBO": {
+    "name": "SABAUR",
+    "zone": "",
+    "state": "",
+    "lon": 87.045918,
+    "lat": 25.239083
+  },
+  "SBV": {
+    "name": "SIMRI BHAKHTIYARPUR",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 86.5973840167,
+    "lat": 25.7208597875
+  },
+  "SDE": {
+    "name": "SADISOPUR",
+    "zone": "",
+    "state": "",
+    "lon": 84.916992,
+    "lat": 25.566169000000002
+  },
+  "SEB": {
+    "name": "SON NAGAR",
+    "zone": "",
+    "state": "",
+    "lon": 84.22927299999999,
+    "lat": 24.882212999999997
+  },
+  "SEG": {
+    "name": "SHEGAON",
+    "zone": "",
+    "state": "",
+    "lon": 76.690331,
+    "lat": 20.801724
+  },
+  "SEGM": {
+    "name": "SEVAGRAM",
+    "zone": "",
+    "state": "",
+    "lon": 78.619225,
+    "lat": 20.739076
+  },
+  "SGG": {
+    "name": "SULTANGANJ",
+    "zone": "",
+    "state": "",
+    "lon": 86.736175,
+    "lat": 25.24085
+  },
+  "SGR": {
+    "name": "SANGMESHWAR",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.546234,
+    "lat": 17.201998999999997
+  },
+  "SHC": {
+    "name": "SAHARSA JN",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 86.594953,
+    "lat": 25.875207999999997
+  },
+  "SHM": {
+    "name": "KOLKATA SHALIMAR",
+    "zone": "SER",
+    "state": "West Bengal",
+    "lon": 88.315615,
+    "lat": 22.555508
+  },
+  "SICY": {
+    "name": "SHAHEED ISHWAR CHOWDHARY HALT",
+    "zone": "",
+    "state": "",
+    "lon": 85.01490964999999,
+    "lat": 24.80741419
+  },
+  "SKGH": {
+    "name": "SAKTESGARH",
+    "zone": "NCR",
+    "state": "Uttar Pradesh",
+    "lon": 82.821887,
+    "lat": 24.999741
+  },
+  "SKJ": {
+    "name": "SAHIBPUR KAMAL JN",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 86.4001292639,
+    "lat": 25.4270372397
+  },
+  "SKT": {
+    "name": "SAKTI",
+    "zone": "",
+    "state": "",
+    "lon": 82.956526,
+    "lat": 22.011785000000003
+  },
+  "SLF": {
+    "name": "SILLI",
+    "zone": "",
+    "state": "",
+    "lon": 85.82812938660001,
+    "lat": 23.351563397099998
+  },
+  "SLI": {
+    "name": "SANGLI",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.588939,
+    "lat": 16.858669000000003
+  },
+  "SLJ": {
+    "name": "SAKRIGALI JN",
+    "zone": "",
+    "state": "",
+    "lon": 87.715967,
+    "lat": 25.243358999999998
+  },
+  "SMND": {
+    "name": "SARMATANR",
+    "zone": "",
+    "state": "",
+    "lon": 85.65550400000001,
+    "lat": 24.344874
+  },
+  "SNDD": {
+    "name": "SINDHUDURG",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.67934,
+    "lat": 16.111322
+  },
+  "SNQ": {
+    "name": "SANKARPUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.637552,
+    "lat": 24.427623
+  },
+  "SNTD": {
+    "name": "Santaldih",
+    "zone": "SER",
+    "state": "West Bengal",
+    "lon": 86.48312299999999,
+    "lat": 23.596660999999997
+  },
+  "SPJ": {
+    "name": "SAMASTIPUR JN",
+    "zone": "",
+    "state": "",
+    "lon": 85.78736,
+    "lat": 25.858304
+  },
+  "SRC": {
+    "name": "SANTRAGACHI JN",
+    "zone": "",
+    "state": "",
+    "lon": 88.284011,
+    "lat": 22.58393
+  },
+  "SSG": {
+    "name": "SHIU SAGAR ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 83.895453,
+    "lat": 24.999464999999997
+  },
+  "SSM": {
+    "name": "SASARAM",
+    "zone": "",
+    "state": "",
+    "lon": 84.019423,
+    "lat": 24.955926
+  },
+  "STL": {
+    "name": "SIMULTALA",
+    "zone": "",
+    "state": "",
+    "lon": 86.541782,
+    "lat": 24.713365
+  },
+  "STN": {
+    "name": "SITARAMPUR",
+    "zone": "",
+    "state": "",
+    "lon": 86.896472,
+    "lat": 23.723864
+  },
+  "STR": {
+    "name": "SATARA",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.063727,
+    "lat": 17.688361
+  },
+  "SUAL": {
+    "name": "SUAL",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "SVJR": {
+    "name": "SHIVAJINAGAR",
+    "zone": "",
+    "state": "",
+    "lon": 73.851147,
+    "lat": 18.531738
+  },
+  "SVRP": {
+    "name": "SHIVANARAYANPUR",
+    "zone": "",
+    "state": "",
+    "lon": 87.3330938318,
+    "lat": 25.2937259592
+  },
+  "SVX": {
+    "name": "SAVARDA",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.515528,
+    "lat": 17.405007
+  },
+  "SWV": {
+    "name": "SAWANTWADI ROAD",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.785308,
+    "lat": 15.866512
+  },
+  "SYJ": {
+    "name": "SAIDRAJA",
+    "zone": "",
+    "state": "",
+    "lon": 83.35118,
+    "lat": 25.253531
+  },
+  "TATA": {
+    "name": "TATANAGAR JN",
+    "zone": "",
+    "state": "",
+    "lon": 86.20056000000001,
+    "lat": 22.768954
+  },
+  "TAZ": {
+    "name": "TARGAON",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.155817,
+    "lat": 17.514242
+  },
+  "TELO": {
+    "name": "TELO",
+    "zone": "",
+    "state": "",
+    "lon": 86.13389199999999,
+    "lat": 23.811038
+  },
+  "TET": {
+    "name": "TETULMARI",
+    "zone": "",
+    "state": "",
+    "lon": 86.34357,
+    "lat": 23.814441
+  },
+  "TGN": {
+    "name": "TALEGAON",
+    "zone": "",
+    "state": "",
+    "lon": 73.67201399999999,
+    "lat": 18.734829
+  },
+  "THO": {
+    "name": "TULIN",
+    "zone": "",
+    "state": "",
+    "lon": 85.902125,
+    "lat": 23.378363
+  },
+  "THVM": {
+    "name": "THIVIM",
+    "zone": "KR",
+    "state": "Goa",
+    "lon": 73.87610400000001,
+    "lat": 15.62955
+  },
+  "TIS": {
+    "name": "TATISILWAI",
+    "zone": "",
+    "state": "",
+    "lon": 85.435706,
+    "lat": 23.369844999999998
+  },
+  "TIT": {
+    "name": "TALIT",
+    "zone": "",
+    "state": "",
+    "lon": 87.819122,
+    "lat": 23.29331
+  },
+  "TKB": {
+    "name": "TUPKADIH",
+    "zone": "",
+    "state": "",
+    "lon": 86.0638904572,
+    "lat": 23.7136175901
+  },
+  "TKN": {
+    "name": "TANKUPPA",
+    "zone": "",
+    "state": "",
+    "lon": 85.119402,
+    "lat": 24.704046
+  },
+  "TMR": {
+    "name": "TUMSAR ROAD",
+    "zone": "",
+    "state": "",
+    "lon": 79.75141900000001,
+    "lat": 21.342437
+  },
+  "TNA": {
+    "name": "THANE",
+    "zone": "",
+    "state": "",
+    "lon": 72.97541700000001,
+    "lat": 19.185757000000002
+  },
+  "TNW": {
+    "name": "THAPAR NAGAR",
+    "zone": "",
+    "state": "",
+    "lon": 86.70137,
+    "lat": 23.769198
+  },
+  "TPH": {
+    "name": "TINPAHAR JN",
+    "zone": "",
+    "state": "",
+    "lon": 87.7438070306,
+    "lat": 24.996925863999998
+  },
+  "TUN": {
+    "name": "TOHANA",
+    "zone": "NR",
+    "state": "Haryana",
+    "lon": 75.904581,
+    "lat": 29.7266
+  },
+  "UCR": {
+    "name": "Unchahar Junction",
+    "zone": "NR",
+    "state": "Uttar Pradesh",
+    "lon": 81.30014299999999,
+    "lat": 25.902315
+  },
+  "UDL": {
+    "name": "ANDAL JN",
+    "zone": "",
+    "state": "",
+    "lon": 87.181194,
+    "lat": 23.579012000000002
+  },
+  "ULT": {
+    "name": "KULTI",
+    "zone": "",
+    "state": "",
+    "lon": 86.84886999999999,
+    "lat": 23.737816
+  },
+  "UND": {
+    "name": "UNCHDIH",
+    "zone": "",
+    "state": "",
+    "lon": 82.1633748193,
+    "lat": 25.1924197817
+  },
+  "UREN": {
+    "name": "UREN",
+    "zone": "",
+    "state": "",
+    "lon": 86.2142016541,
+    "lat": 25.1712379405
+  },
+  "VBW": {
+    "name": "VAIBHAVWADI RD",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.707645,
+    "lat": 16.512013
+  },
+  "VDS": {
+    "name": "VIDYASAGAR",
+    "zone": "",
+    "state": "",
+    "lon": 86.69841500000001,
+    "lat": 24.103820000000002
+  },
+  "VEER": {
+    "name": "VEER",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.3300770068,
+    "lat": 18.113401793300003
+  },
+  "VID": {
+    "name": "VILAVADE",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.619321,
+    "lat": 16.785593
+  },
+  "VINH": {
+    "name": "VINHERE",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.38400999999999,
+    "lat": 17.907649
+  },
+  "VRLI": {
+    "name": "VRLI",
+    "zone": "",
+    "state": "",
+    "lat": null,
+    "lon": null
+  },
+  "VV": {
+    "name": "VALIVADE",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.298965,
+    "lat": 16.703574
+  },
+  "VYN": {
+    "name": "VYASNAGAR",
+    "zone": "",
+    "state": "",
+    "lon": 83.071351,
+    "lat": 25.29701
+  },
+  "WENA": {
+    "name": "Wena",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 85.5319560193,
+    "lat": 25.3266239799
+  },
+  "WR": {
+    "name": "WARDHA JN",
+    "zone": "",
+    "state": "",
+    "lon": 78.594157,
+    "lat": 20.732777
+  },
+  "WTR": {
+    "name": "WATHAR",
+    "zone": "CR",
+    "state": "Maharashtra",
+    "lon": 74.135767,
+    "lat": 17.89054
+  },
+  "XBKJ": {
+    "name": "Bikramganj",
+    "zone": "ECR",
+    "state": "Bihar",
+    "lon": 84.27373100000001,
+    "lat": 25.218913999999998
+  },
+  "YDD": {
+    "name": "YADUDIH",
+    "zone": "",
+    "state": "",
+    "lon": 85.70089899999999,
+    "lat": 24.329874999999998
+  },
+  "YGM": {
+    "name": "YADUGRAM BH",
+    "zone": "",
+    "state": "",
+    "lon": 85.32401399999999,
+    "lat": 24.543289
+  },
+  "ZARP": {
+    "name": "ZARAP",
+    "zone": "KR",
+    "state": "Maharashtra",
+    "lon": 73.734105,
+    "lat": 15.94768
+  }
+}
